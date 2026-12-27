@@ -65,9 +65,10 @@ function route() {
   open = !!p;
   $("#home").hidden = open; $("#detail").hidden = !open;
   if (p) {
+    const links = p.links?.length ? p.links : [{ label: p.action || "View code", url: p.link }];
     $("#detail").innerHTML = `<a class="back" href="#work">${icon("back")}Projects</a><h1 tabindex="-1">${p.name}</h1>
       <p>${p.summary}</p><p>${p.about}</p><dl><dt>Built with</dt><dd>${p.tools.join(", ")}</dd></dl>
-      <a class="open" href="${p.link}" target="_blank" rel="noopener">${p.action || "View code"}</a>`;
+      <div class="project-links">${links.map((item, i) => `<a class="open" href="${item.url}" target="_blank" rel="noopener">${item.label}</a>`).join("")}</div>`;
     scrollTo({ top: 0, behavior: "instant" });
     $("#detail h1").focus({ preventScroll: true });
   } else if (closing) {
