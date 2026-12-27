@@ -7,7 +7,7 @@
 <meta name="description" content="Boniface Njuguna is a Computer Science student in Kenya building practical software systems, automation, APIs, and security- and networking-focused projects.">
 <link rel="canonical" href="https://bonifacenjuguna.netlify.app/">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<meta name="theme-color" content="#0b0c0e">
+<meta name="theme-color" content="#1e1f28">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://bonifacenjuguna.netlify.app/">
 <meta property="og:title" content="Boniface Njuguna — Software, Security & Networking">
@@ -17,153 +17,47 @@
 <meta name="twitter:title" content="Boniface Njuguna — Software, Security & Networking">
 <meta name="twitter:description" content="A practical portfolio of software systems, automation, APIs, networking and security-focused work.">
 <link rel="sitemap" type="application/xml" href="/sitemap.xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
-<style>
-:root{
-  --bg:#0b0c0e;--surface:#111317;--surface2:#16191e;--line:#272b32;
-  --text:#f4f2ec;--muted:#a4a7ad;--dim:#70747c;--accent:#d7ad58;
-  --accent2:#f0ca78;--accent-bg:rgba(215,173,88,.10);--max:1180px;
-  --serif:"DM Serif Display",Georgia,serif;--sans:"DM Sans",ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--display:"Space Grotesk",ui-sans-serif,system-ui,sans-serif;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scrollbar-color:#30343b var(--bg)}
-body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.65;-webkit-font-smoothing:antialiased}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(255,255,255,.018),transparent 30%);z-index:-1}
-a{color:inherit;text-decoration:none}
-button{font:inherit}
-.wrap{width:min(calc(100% - 40px),var(--max));margin:auto}
-.skip{position:absolute;left:12px;top:-60px;background:var(--accent);color:#15110a;padding:10px 16px;border-radius:8px;z-index:100}.skip:focus{top:12px}
-.nav{position:sticky;top:0;z-index:50;border-bottom:1px solid transparent;background:rgba(11,12,14,.86);backdrop-filter:blur(16px)}
-.nav-inner{height:72px;display:flex;align-items:center;justify-content:space-between}
-.brand{font-family:var(--display);font-weight:600;letter-spacing:-.045em;font-size:1.05rem}.brand span{color:var(--accent)}
-.menu-toggle{display:none;width:40px;height:40px;border:1px solid var(--line);border-radius:8px;background:var(--surface);align-items:center;justify-content:center;flex-direction:column;gap:5px;cursor:pointer}.menu-toggle span{display:block;width:16px;height:1.5px;background:var(--text);transition:transform .2s ease}.menu-toggle[aria-expanded="true"] span:first-child{transform:translateY(3.25px) rotate(45deg)}.menu-toggle[aria-expanded="true"] span:last-child{transform:translateY(-3.25px) rotate(-45deg)}.navlinks{display:flex;gap:4px;align-items:center}.navlinks a{padding:9px 13px;color:var(--muted);font-size:.84rem;border-radius:8px}.navlinks a:hover{color:var(--text);background:var(--surface)}
-.nav-cta{border:1px solid var(--line)!important;color:var(--text)!important}
-.hero{padding:clamp(78px,10vw,132px) 0 96px;border-bottom:1px solid var(--line);min-height:calc(100vh - 72px);display:flex;align-items:center}
-.hero-grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(250px,.45fr);gap:80px;align-items:end;width:100%}
-.kicker{display:flex;align-items:center;gap:11px;color:var(--accent);font-family:var(--display);font-size:.68rem;text-transform:uppercase;letter-spacing:.16em;font-weight:600;margin-bottom:25px}.kicker:after{content:"";width:8px;height:8px;border:1px solid var(--accent);border-radius:50%;margin-left:2px}
-.kicker:before{content:"";width:30px;height:1px;background:var(--accent)}
-h1{font-family:var(--display);font-size:clamp(4.2rem,9.2vw,9.2rem);line-height:.86;letter-spacing:-.085em;font-weight:600;margin:0;max-width:1050px}
-h1 em{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--accent);letter-spacing:-.055em}
-.hero-copy{font-size:clamp(1rem,1.35vw,1.16rem);line-height:1.55;color:var(--muted);max-width:610px;margin:34px 0 30px}
-.actions{display:flex;gap:9px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;gap:8px;border-radius:5px;padding:11px 16px;font-size:.78rem;font-family:var(--display);font-weight:600;border:1px solid var(--line);transition:.2s ease}.btn.primary{background:var(--accent);color:#171209;border-color:var(--accent)}.btn:hover{transform:translateY(-2px);border-color:#454a53}.btn.primary:hover{background:var(--accent2);border-color:var(--accent2)}
-.hero-note{border-left:1px solid var(--line);padding:0 0 2px 26px;color:var(--muted);font-size:.84rem;align-self:end;max-width:280px}.hero-note strong{display:block;color:var(--text);font-family:var(--display);font-size:.67rem;text-transform:uppercase;letter-spacing:.15em;margin-bottom:11px}.hero-note p{margin:0 0 18px}.meta{display:flex;flex-wrap:wrap;gap:8px}.meta span{border:0;border-left:1px solid var(--line);border-radius:0;padding:2px 0 2px 9px;color:var(--dim);font-size:.68rem}
-.section{padding:105px 0;border-bottom:1px solid var(--line)}.section-head{display:grid;grid-template-columns:180px 1fr;gap:40px;margin-bottom:52px}.eyebrow{font-size:.72rem;color:var(--accent);letter-spacing:.14em;text-transform:uppercase;font-weight:750;padding-top:8px}.section-title{font-size:clamp(2rem,4vw,3.6rem);line-height:1.05;letter-spacing:-.045em;margin:0}.section-intro{color:var(--muted);max-width:680px;margin:15px 0 0;font-size:1rem}
-.project{display:grid;grid-template-columns:90px 1fr 160px;gap:25px;padding:28px 0;border-top:1px solid var(--line);transition:padding .2s ease}.project:last-child{border-bottom:1px solid var(--line)}.project:hover{padding-left:10px;padding-right:10px;background:linear-gradient(90deg,rgba(255,255,255,.018),transparent)}
-.project-num{font-family:var(--serif);font-size:1.1rem;color:var(--accent)}.project h3{font-size:clamp(1.35rem,2vw,1.8rem);letter-spacing:-.03em;margin:0 0 7px}.project p{color:var(--muted);margin:0;max-width:720px;font-size:.93rem}.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:15px}.tag{font-size:.68rem;color:var(--dim);border:1px solid var(--line);padding:4px 7px;border-radius:5px}.project-link{justify-self:end;align-self:start;color:var(--accent);font-size:.8rem;font-weight:700}.project-link:hover{text-decoration:underline}
-.deep{margin-top:65px}.deep-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.deep-card{border:1px solid var(--line);background:var(--surface);padding:25px;border-radius:12px}.deep-card .num{font-family:var(--serif);color:var(--accent);font-size:1.25rem}.deep-card h4{margin:12px 0 8px;font-size:1rem}.deep-card p{color:var(--muted);font-size:.84rem;margin:0}
-.now{display:grid;grid-template-columns:1fr 1fr;gap:50px}.now-copy{font-size:1.35rem;line-height:1.45;max-width:620px}.now-list{border-top:1px solid var(--line)}.now-item{display:flex;justify-content:space-between;gap:20px;padding:15px 0;border-bottom:1px solid var(--line);font-size:.88rem}.now-item span:last-child{color:var(--muted);text-align:right}
-.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.skill{border:1px solid var(--line);background:var(--surface);padding:17px;border-radius:9px}.skill b{display:block;font-size:.84rem;margin-bottom:7px}.skill span{font-size:.76rem;color:var(--muted)}
-.about{display:grid;grid-template-columns:1fr 1fr;gap:80px}.about p{color:var(--muted);font-size:1rem;max-width:620px}.about p:first-child{color:var(--text);font-size:1.2rem;line-height:1.55}
-.contact{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end}.contact h2{font-size:clamp(2.4rem,6vw,5.5rem);line-height:.95;letter-spacing:-.06em;margin:0}.contact h2 em{font-family:var(--serif);font-weight:400;color:var(--accent)}.contact-side{color:var(--muted)}.contact-side p{margin:0 0 22px}.contact-links{display:flex;flex-wrap:wrap;gap:8px}.contact-links a{border:1px solid var(--line);padding:9px 12px;border-radius:7px;font-size:.8rem}.contact-links a:hover{border-color:var(--accent);color:var(--accent)}
-footer{padding:28px 0;color:var(--dim);font-size:.72rem;display:flex;justify-content:space-between;gap:20px}.footer-links{display:flex;gap:15px}.footer-links a:hover{color:var(--text)}
-@media(max-width:850px){.hero-grid,.about,.contact,.now{grid-template-columns:1fr}.hero-note{border-left:0;border-top:1px solid var(--line);padding:22px 0 0}.section-head{grid-template-columns:1fr;gap:8px;margin-bottom:35px}.deep-grid{grid-template-columns:1fr 1fr}.skills{grid-template-columns:1fr 1fr}.project{grid-template-columns:55px 1fr}.project-link{grid-column:2;justify-self:start}}
-@media(max-width:620px){.wrap{width:min(calc(100% - 28px),var(--max))}.nav-inner{height:62px;position:relative}.menu-toggle{display:flex}.navlinks{display:none;position:absolute;top:calc(100% + 8px);right:0;left:0;flex-direction:column;align-items:stretch;gap:3px;padding:8px;border:1px solid var(--line);border-radius:10px;background:rgba(17,19,23,.98);box-shadow:0 14px 35px rgba(0,0,0,.35)}.navlinks.is-open{display:flex}.navlinks a{padding:12px}.navlinks .nav-cta{border:0!important}.hero{padding:82px 0 85px}.hero-grid{gap:45px}h1{font-size:clamp(3rem,17vw,5rem)}.hero-copy{font-size:1rem}.section{padding:78px 0}.deep-grid,.skills{grid-template-columns:1fr}.project{grid-template-columns:38px 1fr;gap:14px}.project-link{grid-column:2}.project:hover{padding-left:0;padding-right:0;background:none}.now-copy{font-size:1.12rem}footer{display:block}.footer-links{margin-top:12px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.project{transition:none}}
-</style>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfilePage","url":"https://bonifacenjuguna.netlify.app/","name":"Boniface Njuguna — Portfolio","description":"Portfolio of Boniface Njuguna, a Computer Science student building practical software systems.","mainEntity":{"@type":"Person","@id":"https://bonifacenjuguna.netlify.app/#person","name":"Boniface Njuguna","jobTitle":"Computer Science Student","url":"https://bonifacenjuguna.netlify.app/","sameAs":["https://github.com/bonifacenjuguna","https://linkedin.com/in/avoenix","https://t.me/bonifacenjuguna"]}}
-</script>
+<link rel="stylesheet" href="styles.css">
+<script>try{var t=localStorage.getItem("theme")}catch(e){}document.documentElement.dataset.theme=t||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark")</script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<nav class="nav" aria-label="Primary navigation"><div class="wrap nav-inner">
-<a class="brand" href="#">Boniface<span>.</span></a>
-<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-links" aria-label="Open navigation menu"><span></span><span></span></button>
-<div class="navlinks" id="primary-links"><a href="#work">Work</a><a href="#approach">Approach</a><a href="#about">About</a><a class="nav-cta" href="#contact">Contact</a></div>
-</div></nav>
-
-<main id="main">
-<section class="hero"><div class="wrap hero-grid">
-<div>
-<div class="kicker">Computer Science / Software / Kenya</div>
-<h1>I build software<br>that <em>holds up.</em></h1>
-<p class="hero-copy">I'm Boniface Njuguna, a Computer Science student building practical systems across backend engineering, automation, cybersecurity and networking.</p>
-<div class="actions"><a class="btn primary" href="#work">View selected work <span>↘</span></a><a class="btn" href="https://github.com/bonifacenjuguna" target="_blank" rel="noopener">GitHub ↗</a></div>
-</div>
-<aside class="hero-note">
-<strong>Where I'm going deeper</strong>
-<p>From the API to the network boundary — build it, test it, understand it, improve it.</p>
-<div class="meta"><span>Backend</span><span>Security</span><span>Networking</span><span>Automation</span></div>
-</aside>
-</div></section>
-
-<section class="section" id="work"><div class="wrap">
-<div class="section-head"><div class="eyebrow">01 / Selected work</div><div><h2 class="section-title">Projects with a reason to exist.</h2><p class="section-intro">A few systems I've built and iterated on. The interesting part isn't just the interface — it's the engineering behind it.</p></div></div>
-<div class="projects">
-<article class="project"><div class="project-num">01</div><div><h3>GitroHub</h3><p>A Telegram-based developer assistant for GitHub workflows, repository operations, diagnostics and controlled access. Built around practical automation and security-conscious handling of credentials and permissions.</p><div class="tags"><span class="tag">Node.js</span><span class="tag">GitHub API</span><span class="tag">Telegram</span><span class="tag">Access control</span></div></div><a class="project-link" href="https://github.com/bonifacenjuguna/GitroHub" target="_blank" rel="noopener">Repository ↗</a></article>
-<article class="project"><div class="project-num">02</div><div><h3>SpeedNett</h3><p>An internet speed-testing project built around real download and upload measurement, API endpoints and responsive client-side measurement. A hands-on exploration of networking, latency, throughput and browser performance.</p><div class="tags"><span class="tag">JavaScript</span><span class="tag">APIs</span><span class="tag">Networking</span><span class="tag">Performance</span></div></div><a class="project-link" href="https://github.com/bonifacenjuguna/ishownet" target="_blank" rel="noopener">Repository ↗</a></article>
-<article class="project"><div class="project-num">03</div><div><h3>PricePing</h3><p>A Telegram crypto intelligence bot that watches public market data and reacts to configurable price milestones without exchange trading permissions. Designed around automation, external APIs and reliable notifications.</p><div class="tags"><span class="tag">Node.js</span><span class="tag">Telegram</span><span class="tag">REST APIs</span><span class="tag">Automation</span></div></div><a class="project-link" href="https://t.me/PricePingAlertsBot" target="_blank" rel="noopener">Open bot ↗</a></article>
-<article class="project"><div class="project-num">04</div><div><h3>Inbrix</h3><p>A Gmail-to-Telegram automation project exploring OAuth, message delivery, secure credential handling and background processing across connected services.</p><div class="tags"><span class="tag">Node.js</span><span class="tag">Gmail API</span><span class="tag">OAuth</span><span class="tag">Redis</span></div></div><a class="project-link" href="https://github.com/bonifacenjuguna/Inbrix" target="_blank" rel="noopener">Repository ↗</a></article>
-</div>
-<div class="deep"><div class="section-head"><div class="eyebrow">Deep dives</div><div><h3 class="section-title" style="font-size:2rem">How I think about systems.</h3></div></div>
-<div class="deep-grid">
-<div class="deep-card"><div class="num">01</div><h4>Build the real thing</h4><p>I prefer working software over isolated tutorials — APIs, bots, databases, authentication and deployment included.</p></div>
-<div class="deep-card"><div class="num">02</div><h4>Break it, then understand it</h4><p>Debugging is part of the build. I trace failures through code, runtime behaviour, APIs and infrastructure.</p></div>
-<div class="deep-card"><div class="num">03</div><h4>Security from the start</h4><p>Access control, credential handling and safe system boundaries are becoming a core part of how I design projects.</p></div>
-</div></div>
-</div></section>
-
-<section class="section" id="approach"><div class="wrap">
-<div class="section-head"><div class="eyebrow">02 / Current direction</div><div><h2 class="section-title">Learning by building.</h2><p class="section-intro">My interests are converging around the layer where software meets infrastructure.</p></div></div>
-<div class="now"><p class="now-copy">I'm strengthening my Computer Science foundations while moving deeper into cybersecurity and networking — especially the practical side: protocols, APIs, systems, authentication, monitoring and failure analysis.</p>
-<div class="now-list">
-<div class="now-item"><span>Cybersecurity</span><span>Foundations → deeper practice</span></div>
-<div class="now-item"><span>Networking</span><span>Protocols · analysis · infrastructure</span></div>
-<div class="now-item"><span>Backend systems</span><span>APIs · databases · services</span></div>
-<div class="now-item"><span>Automation</span><span>Bots · integrations · scheduled work</span></div>
-<div class="now-item"><span>Engineering habits</span><span>Test · debug · monitor · improve</span></div>
-</div></div>
-</div></section>
-
-<section class="section"><div class="wrap">
-<div class="section-head"><div class="eyebrow">03 / Toolbox</div><div><h2 class="section-title">Tools I actually use.</h2><p class="section-intro">Grouped by where they fit into the systems I build, rather than a giant list of every technology I've touched.</p></div></div>
-<div class="skills">
-<div class="skill"><b>Languages</b><span>Python · JavaScript · C++ · TypeScript · SQL · Bash</span></div>
-<div class="skill"><b>Backend</b><span>Node.js · Express · REST APIs · Authentication · OAuth</span></div>
-<div class="skill"><b>Data</b><span>SQLite · PostgreSQL · Redis</span></div>
-<div class="skill"><b>Infrastructure</b><span>Git · GitHub · Vercel · Railway · Linux</span></div>
-<div class="skill"><b>Networking</b><span>TCP/IP · HTTP · APIs · network analysis</span></div>
-<div class="skill"><b>Security</b><span>Access control · credential handling · security fundamentals</span></div>
-<div class="skill"><b>Automation</b><span>Telegram bots · integrations · scheduled jobs</span></div>
-<div class="skill"><b>Workflow</b><span>Build · test · debug · monitor · iterate</span></div>
-</div>
-</div></section>
-
-<section class="section" id="about"><div class="wrap">
-<div class="section-head"><div class="eyebrow">04 / About</div><div><h2 class="section-title">Still becoming the engineer I want to be.</h2></div></div>
-<div class="about"><div><p>I'm a Computer Science student who learns best by turning ideas into working systems.</p><p>That has led me through Telegram bots, backend services, APIs, authentication, databases, internet measurement and automation. I'm now deliberately strengthening the fundamentals underneath those projects — especially cybersecurity and networking.</p></div><div><p>I care about understanding what happens beneath the interface: how requests move, how data is stored, how permissions are enforced, how systems fail and how to make them more reliable.</p><p>I'm not presenting the learning journey as finished. This portfolio is part of it.</p></div></div>
-</div></section>
-
-<section class="section" id="contact"><div class="wrap contact">
-<h2>Let's build<br>something <em>real.</em></h2>
-<div class="contact-side"><p>If you want to talk about a project, collaboration, engineering or just something interesting you're building, reach out.</p><div class="contact-links"><a href="mailto:njugunaboniface211@gmail.com">Email</a><a href="https://github.com/bonifacenjuguna" target="_blank" rel="noopener">GitHub</a><a href="https://linkedin.com/in/avoenix" target="_blank" rel="noopener">LinkedIn</a><a href="https://t.me/bonifacenjuguna" target="_blank" rel="noopener">Telegram</a></div></div>
-</div></section>
+<a class="skip" href="#work">Skip to projects</a>
+<header><a class="brand" href="#top">Boniface Njuguna</a>
+<div class="themes" role="group" aria-label="Theme">
+<button data-set="light"><svg data-i="sun"></svg><span>Light</span></button>
+<button data-set="dark"><svg data-i="moon"></svg><span>Dark</span></button>
+<button data-set="black"><svg data-i="stars"></svg><span>Black</span></button>
+</div></header>
+<main id="home">
+<section id="top" class="hero"><h1>I build software that holds up.</h1>
+<p>Computer Science student in Kenya, working on Android apps, backends and automation, and going deeper into security and networking.</p></section>
+<section id="work"><h2>Projects</h2>
+<label class="search"><svg data-i="search"></svg><input id="q" type="search" placeholder="Search projects or tools" aria-label="Search projects or tools"></label>
+<div id="kinds" class="chips" role="group" aria-label="Filter projects"></div>
+<ul id="list" class="rows"></ul>
+<p id="empty" hidden>No project matches. Clear the search or choose All.</p>
+<noscript><p><a href="https://github.com/bonifacenjuguna">See the projects on GitHub</a></p></noscript></section>
+<section id="about"><h2>About</h2>
+<p>I learn best by turning ideas into working systems. I build the real thing, break it, then trace the failure until I understand it.</p>
+<p>I care about what happens beneath the interface: how requests move, how data is stored, how permissions are enforced and how systems fail. I am still learning, and this page grows with me.</p>
+<dl>
+<dt>Languages</dt><dd>Kotlin, Python, JavaScript, TypeScript, C++, SQL, Bash</dd>
+<dt>Apps and backend</dt><dd>Jetpack Compose, Node.js, Express, REST APIs, OAuth</dd>
+<dt>Data</dt><dd>SQLite, PostgreSQL, Redis</dd>
+<dt>Infrastructure</dt><dd>Git, GitHub, Vercel, Railway, Linux</dd>
+<dt>Going deeper</dt><dd>TCP/IP, network analysis, access control</dd>
+</dl></section>
+<section id="contact"><h2>Contact</h2><p>Have a project or an idea? Write to me.</p>
+<ul class="rows">
+<li><a href="mailto:njugunaboniface211@gmail.com"><svg data-i="mail"></svg><b>Email</b><small>njugunaboniface211@gmail.com</small></a></li>
+<li><a href="https://github.com/bonifacenjuguna"><svg data-i="folder"></svg><b>GitHub</b><small>bonifacenjuguna</small></a></li>
+<li><a href="https://linkedin.com/in/avoenix"><svg data-i="globe"></svg><b>LinkedIn</b><small>in/avoenix</small></a></li>
+<li><a href="https://t.me/bonifacenjuguna"><svg data-i="send"></svg><b>Telegram</b><small>@bonifacenjuguna</small></a></li>
+</ul></section>
 </main>
-<footer class="wrap"><span>© <span id="year"></span> Boniface Njuguna</span><div class="footer-links"><a href="#main">Back to top ↑</a><a href="https://github.com/bonifacenjuguna/Portfolio" target="_blank" rel="noopener">Source ↗</a></div></footer>
-<script>
-document.getElementById("year").textContent=new Date().getFullYear();
-const menuButton=document.querySelector(".menu-toggle");
-const navigation=document.getElementById("primary-links");
-function setMenuOpen(open){
-  menuButton.setAttribute("aria-expanded",String(open));
-  menuButton.setAttribute("aria-label",open?"Close navigation menu":"Open navigation menu");
-  navigation.classList.toggle("is-open",open);
-}
-menuButton.addEventListener("click",()=>setMenuOpen(menuButton.getAttribute("aria-expanded")!=="true"));
-navigation.addEventListener("click",event=>{
-  if(event.target.closest("a")) setMenuOpen(false);
-});
-document.addEventListener("keydown",event=>{
-  if(event.key==="Escape"&&menuButton.getAttribute("aria-expanded")==="true"){
-    setMenuOpen(false);
-    menuButton.focus();
-  }
-});
-document.addEventListener("click",event=>{
-  if(!event.target.closest(".nav-inner")) setMenuOpen(false);
-});
-</script>
+<article id="detail" hidden></article>
+<nav class="dock" aria-label="Sections"><a href="#work"><svg data-i="folder"></svg>Projects</a><a href="#about"><svg data-i="user"></svg>About</a><a href="#contact"><svg data-i="send"></svg>Contact</a></nav>
+<div id="ring" aria-hidden="true"></div>
+<script src="projects.js"></script><script src="app.js"></script>
 </body>
 </html>

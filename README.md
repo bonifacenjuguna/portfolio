@@ -39,3 +39,11 @@ https://bonifacenjuguna.netlify.app
 - Email: njugunaboniface211@gmail.com
 
 > Code. Create. Learn. Repeat.
+
+## Adding a project
+
+Edit `projects.js`: copy a block, paste it at the top and change the text. The list, filters, search and project page update themselves.
+
+## Design rules
+
+Flat rows, no cards, no emoji, three motions, Light, Dark and Black themes, no tracking and no outside fonts.
