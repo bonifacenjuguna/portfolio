@@ -15,7 +15,7 @@ Personal portfolio for Boniface Njuguna, a Computer Science student building pra
 
 ## Projects
 
-The portfolio's interactive project directory is maintained in [`projects.js`](projects.js). It includes every public project repository, with project summaries, technology details and available live products, bots, downloads or other external links.
+The portfolio's interactive project directory is maintained in [`projects.js`](projects.js). Each entry records its type, verified languages and tools, build instructions, main features, status, repository link, live or external destinations, and screenshots when public image assets are available. Private repositories are intentionally excluded. PricePing remains as a separate Telegram bot entry because no matching public source repository was found.
 
 | Project | Focus | Project / live link |
 | --- | --- | --- |

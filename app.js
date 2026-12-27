@@ -38,12 +38,13 @@ document.querySelectorAll("[data-set]").forEach(b => b.onclick = e => {
 mark();
 
 const slug = p => "p-" + p.name.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+const safe = value => String(value ?? "").replace(/[&<>"']/g, ch => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
 let kind = "All";
 function list() {
   const q = $("#q").value.trim().toLowerCase();
   const found = PROJECTS.filter(p => (kind === "All" || p.kind === kind) &&
-    [p.name, p.summary, p.kind, ...p.tools].join(" ").toLowerCase().includes(q));
-  $("#list").innerHTML = found.map(p => `<li><a href="#${slug(p)}">${icon(p.icon)}<b>${p.name}</b><small>${p.summary}</small></a></li>`).join("");
+    [p.name, p.summary, p.about, p.kind, p.type, p.status, ...(p.languages || []), ...(p.tools || []), ...(p.features || [])].join(" ").toLowerCase().includes(q));
+  $("#list").innerHTML = found.map(p => `<li><a href="#${slug(p)}">${icon(p.icon)}<b>${safe(p.name)}</b><small>${safe(p.summary)}</small></a></li>`).join("");
   $("#empty").hidden = found.length > 0;
   $("#kinds").innerHTML = ["All", ...new Set(PROJECTS.map(p => p.kind))]
     .map(k => `<button aria-pressed="${k === kind}" data-kind="${k}">${k}</button>`).join("");
@@ -65,10 +66,39 @@ function route() {
   open = !!p;
   $("#home").hidden = open; $("#detail").hidden = !open;
   if (p) {
-    const links = p.links?.length ? [...p.links, ...(p.links.some(item => item.url === p.link) ? [] : [{ label: "GitHub repository", url: p.link }])] : [{ label: p.action || "View code", url: p.link }];
-    $("#detail").innerHTML = `<a class="back" href="#work">${icon("back")}Projects</a><h1 tabindex="-1">${p.name}</h1>
-      <p>${p.summary}</p><p>${p.about}</p><dl><dt>Built with</dt><dd>${p.tools.join(", ")}</dd></dl>
-      <div class="project-links">${links.map((item, i) => `<a class="open" href="${item.url}" target="_blank" rel="noopener">${item.label}</a>`).join("")}</div>`;
+    const repoUrl = p.repo || p.link || "";
+    const candidates = [
+      ...(p.live ? [{ label: p.liveLabel || "Live project", url: p.live }] : []),
+      ...(Array.isArray(p.links) ? p.links : []),
+      ...(repoUrl ? [{ label: "GitHub repository", url: repoUrl }] : [])
+    ];
+    const seen = new Set();
+    const links = candidates.filter(item => item?.url && !seen.has(item.url) && seen.add(item.url));
+    const meta = [
+      ["Project type", p.type],
+      ["Status", p.status],
+      ["Languages", (p.languages || []).join(", ")],
+      ["Tools and frameworks", (p.tools || []).join(", ")],
+      ["Build", p.build]
+    ].filter(([, value]) => typeof value === "string" && value.trim());
+    const metaHtml = meta.map(([label, value]) => `<dt>${safe(label)}</dt><dd>${safe(value)}</dd>`).join("");
+    const features = Array.isArray(p.features) ? p.features : [];
+    const featureHtml = features.length
+      ? `<section class="project-section"><h2>Features</h2><ul class="project-features">${features.map(item => `<li>${safe(item)}</li>`).join("")}</ul></section>`
+      : "";
+    const shots = Array.isArray(p.screenshots) ? p.screenshots : [];
+    const screenshotHtml = shots.length
+      ? `<section class="project-section"><h2>Screenshots</h2><div class="project-screenshots">${shots.map(item => {
+          const shot = typeof item === "string" ? { src: item, alt: p.name, caption: "" } : item;
+          return `<figure><img src="${safe(shot.src)}" alt="${safe(shot.alt || p.name)}" loading="lazy">${shot.caption ? `<figcaption>${safe(shot.caption)}</figcaption>` : ""}</figure>`;
+        }).join("")}</div></section>`
+      : "";
+    const linkHtml = links.map(item => `<a class="open" href="${safe(item.url)}" target="_blank" rel="noopener noreferrer">${safe(item.label || "Open link")}</a>`).join("");
+    $("#detail").innerHTML = `<a class="back" href="#work">${icon("back")}Projects</a><h1 tabindex="-1">${safe(p.name)}</h1>
+      <p>${safe(p.summary)}</p><p>${safe(p.about)}</p>
+      ${metaHtml ? `<dl>${metaHtml}</dl>` : ""}
+      ${featureHtml}${screenshotHtml}
+      ${linkHtml ? `<div class="project-links">${linkHtml}</div>` : ""}`;
     scrollTo({ top: 0, behavior: "instant" });
     $("#detail h1").focus({ preventScroll: true });
   } else if (closing) {

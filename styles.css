@@ -54,3 +54,15 @@ body{padding-bottom:6rem}
 @keyframes ring{from{transform:scale(0)}80%{opacity:1}to{transform:scale(1);opacity:0}}
 @keyframes glint{0%,70%{opacity:0}85%{opacity:1}to{opacity:0}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+
+/* Project detail metadata and optional screenshots. */
+#detail dl{margin-block:2rem}
+#detail dd{overflow-wrap:anywhere}
+.project-section{margin-block:2.5rem}
+.project-features{padding-left:1.25rem;color:var(--mute)}
+.project-features li{margin-block:.45rem}
+.project-links{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:1.5rem}
+.project-screenshots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:1rem}
+.project-screenshots figure{margin:0;min-width:0}
+.project-screenshots img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:1rem}
+.project-screenshots figcaption{margin-top:.4rem;color:var(--mute);font-size:.88rem}
