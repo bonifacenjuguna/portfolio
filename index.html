@@ -30,18 +30,19 @@
 </div></header>
 <main id="home">
 <section id="top" class="hero"><h1>I build software that holds up.</h1>
-<p>Computer Science student in Kenya, working on Android apps, backends and automation, and going deeper into security and networking.</p></section>
-<section id="work"><h2>Projects</h2>
+<p>Computer Science student in Kenya, building Android apps, Telegram bots and web tools, and going deeper into security and networking.</p></section>
+<section id="work" aria-label="Projects">
+<div id="bar" class="bar"></div>
 <label class="search"><svg data-i="search"></svg><input id="q" type="search" placeholder="Search projects or tools" aria-label="Search projects or tools"></label>
-<div id="kinds" class="chips" role="group" aria-label="Filter projects"></div>
-<ul id="list" class="rows"></ul>
+<div id="langs" class="chips" role="group" aria-label="Filter by language"></div>
+<div id="list"></div>
 <p id="empty" hidden>No project matches. Clear the search or choose All.</p>
 <noscript><p><a href="https://github.com/bonifacenjuguna">See the projects on GitHub</a></p></noscript></section>
 <section id="about"><h2>About</h2>
 <p>I learn best by turning ideas into working systems. I build the real thing, break it, then trace the failure until I understand it.</p>
 <p>I care about what happens beneath the interface: how requests move, how data is stored, how permissions are enforced and how systems fail. I am still learning, and this page grows with me.</p>
 <dl>
-<dt>Languages</dt><dd>Kotlin, Python, JavaScript, TypeScript, C++, SQL, Bash</dd>
+<dt>Languages</dt><dd>Kotlin, Python, JavaScript, TypeScript, C++, SQL, Bash, PowerShell</dd>
 <dt>Apps and backend</dt><dd>Jetpack Compose, Node.js, Express, REST APIs, OAuth</dd>
 <dt>Data</dt><dd>SQLite, PostgreSQL, Redis</dd>
 <dt>Infrastructure</dt><dd>Git, GitHub, Vercel, Railway, Linux</dd>
@@ -55,7 +56,6 @@
 <li><a href="https://t.me/bonifacenjuguna"><svg data-i="send"></svg><b>Telegram</b><small>@bonifacenjuguna</small></a></li>
 </ul></section>
 </main>
-<article id="detail" hidden></article>
 <nav class="dock" aria-label="Sections"><a href="#work"><svg data-i="folder"></svg>Projects</a><a href="#about"><svg data-i="user"></svg>About</a><a href="#contact"><svg data-i="send"></svg>Contact</a></nav>
 <div id="ring" aria-hidden="true"></div>
 <script src="projects.js"></script><script src="app.js"></script>
