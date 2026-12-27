@@ -4,24 +4,35 @@ Personal portfolio for Boniface Njuguna, a Computer Science student building pra
 
 ## What I build
 
-- Web interfaces and backend services
-- REST APIs and integrations
-- Telegram bots and automation
+- Android applications and device-control tools
+- Web applications and dashboards
+- REST APIs, integrations and backend services
+- Telegram bots and automation systems
 - Authentication and OAuth flows
 - Database-backed applications
 - Networking and security-focused experiments
-- Deployment, monitoring, debugging, and performance work
+- Deployment, monitoring, debugging and performance work
 
-## Featured projects
+## Projects
 
-| Project | Focus | Repository / link |
+The portfolio's interactive project directory is maintained in [`projects.js`](projects.js). It includes every public project repository, with project summaries, technology details and available live products, bots, downloads or other external links.
+
+| Project | Focus | Project / live link |
 | --- | --- | --- |
-| GitroHub | GitHub developer tooling, Telegram automation, access control | https://github.com/bonifacenjuguna/GitroHub |
-| SpeedNett | Internet speed testing, APIs, networking | https://github.com/bonifacenjuguna/ishownet |
-| PricePing | Crypto price-milestone intelligence bot | https://t.me/PricePingAlertsBot |
-| Inbrix | Gmail-to-Telegram automation and OAuth | https://github.com/bonifacenjuguna/Inbrix |
-| Schedora | Scheduling and Telegram automation | https://github.com/bonifacenjuguna/Schedora |
-| Cloud | Private backend/infrastructure experiments | https://github.com/bonifacenjuguna/Cloud |
+| Avoenix | Offline-first Android automation platform | [Releases and APK](https://github.com/bonifacenjuguna/Avoenix-Releases) · [Latest APK](https://github.com/bonifacenjuguna/Avoenix-Releases/releases/download/current/Avoenix_v0.0.5.apk) |
+| GitPlay | Android Git client | [Website](https://gitplay-mobile.vercel.app) · [GitHub](https://github.com/bonifacenjuguna/GitPlay) |
+| Savah Assistant | Private Android assistant and automation | [GitHub](https://github.com/bonifacenjuguna/savah-assistant) |
+| Aveonix | Android file manager and media tools | [GitHub](https://github.com/bonifacenjuguna/Aveonix) |
+| DROID ADB | Windows Android control center | [GitHub](https://github.com/bonifacenjuguna/DROID-ADB) |
+| SavahBot | YouTube Live moderation and management ecosystem | [Dashboard](https://savahbot.vercel.app) · [GitHub](https://github.com/bonifacenjuguna/SavahBot) |
+| Website Downloader | Website-to-offline-copy Telegram bot | [Telegram bot](https://t.me/WebsiteDownloaderBot) · [GitHub](https://github.com/bonifacenjuguna/WebsiteDownloader) |
+| GitroHub | GitHub repository management through Telegram | [GitHub](https://github.com/bonifacenjuguna/GitroHub) |
+| Schedora | Telegram channel scheduling and publishing | [Telegram bot](https://t.me/SchedoraBot) · [GitHub](https://github.com/bonifacenjuguna/Schedora) |
+| Inbrix | Gmail-to-Telegram forwarding | [Telegram bot](https://t.me/InbrixBot) · [GitHub](https://github.com/bonifacenjuguna/Inbrix) |
+| PricePing | Crypto price alerts | [Telegram bot](https://t.me/PricePingAlertsBot) |
+| Cryptomium | Cryptocurrency market intelligence | [Live website](https://cryptomium.vercel.app) · [GitHub](https://github.com/bonifacenjuguna/Cryptomium) |
+| iShowNet | Internet speed and connection-quality test | [Live website](https://ishownet.vercel.app) · [GitHub](https://github.com/bonifacenjuguna/ishownet) |
+| SavahPhx | Personal bio page and administration dashboard | [Live website](https://savahphx.vercel.app) · [GitHub](https://github.com/bonifacenjuguna/savahphx) |
 
 ## Current direction
 
@@ -42,7 +53,7 @@ https://bonifacenjuguna.netlify.app
 
 ## Adding a project
 
-Edit `projects.js`: copy a block, paste it at the top and change the text. The list, filters, search and project page update themselves.
+Edit `projects.js`: copy a block, paste it at the top and change the text. The list, filters, search and project page update themselves. Add external destinations to the optional `links` array; each link appears as its own action on the project detail page.
 
 ## Design rules
 
